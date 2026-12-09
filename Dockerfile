@@ -1,5 +1,5 @@
 
-FROM php:8.3-apache
+FROM php:8.4-apache
 
 # Installer les dépendances système et extensions PHP
 RUN apt-get update && apt-get install -y \
